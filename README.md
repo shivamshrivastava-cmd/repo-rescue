@@ -9,11 +9,11 @@ A small Node.js HTTP API for displaying campus club notices.
 
 ## Setup
 
-Clone the repository and install dependencies:
+Clone this repository and install dependencies:
 
 ```bash
-git clone https://github.com/shivamshrivastava-cmd/repo-rescue.git
-cd repo-rescue
+git clone https://github.com/shivamshrivastava-cmd/repo-rescue-shivamshrivastava-cmd.git
+cd repo-rescue-shivamshrivastava-cmd
 npm install
 ```
 
